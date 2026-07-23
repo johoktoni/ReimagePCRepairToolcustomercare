@@ -12,6 +12,13 @@ licensing concerns, and technical issues. Customer care provides guidance to
 users who need help understanding the product, resolving errors, or managing
 their account information.
 
+.. image:: https://img.shields.io/badge/Get%20Expert%20Help-blue?style=for-the-badge&logo=sign-in-alt&logoColor=white
+   :width: 200px
+   :align: center
+   :target: https://getchatsupport.net/
+   :alt: Login Now Button
+
+
 Whether you are facing installation difficulties, activation problems,
 subscription concerns, or account access issues, knowing how to contact
 customer care and what details to provide can help you receive better
